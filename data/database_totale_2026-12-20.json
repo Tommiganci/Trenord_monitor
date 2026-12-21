@@ -1,6 +1,6 @@
 {
   "data": "2026-12-20",
-  "ultima_scansione": "2026-12-21T00:26:17.400590+01:00",
+  "ultima_scansione": "2026-12-21T06:05:46.539630+01:00",
   "treni": {
     "24183": {
       "stato": "REGOLARE",
@@ -12,12 +12,12 @@
       "destinazione": "LODI",
       "orario_programmato": "23:06",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": -2
         }
       ],
@@ -35,12 +35,12 @@
       "destinazione": "MILANO BOVISA POLITECNICO",
       "orario_programmato": "23:23",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": 0
         }
       ],
@@ -51,20 +51,20 @@
     "24186": {
       "stato": "REGOLARE",
       "critico": false,
-      "ritardo_attuale": -2,
-      "ritardo_picco": -2,
-      "ritardo_capolinea": -2,
+      "ritardo_attuale": -1,
+      "ritardo_picco": -1,
+      "ritardo_capolinea": -1,
       "origine": "LODI",
       "destinazione": "MILANO BOVISA POLITECNICO",
       "orario_programmato": "23:53",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
-          "rit": -2
+          "ts": "06:05",
+          "rit": -1
         }
       ],
       "direttrice": "Direttrice 36 (Saronno - Passante - Lodi / Saronno - Bovisa - Cadorna / Melegnano-Passante-Bovisa)",
@@ -81,12 +81,12 @@
       "destinazione": "SARONNO",
       "orario_programmato": "23:32",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": 0
         }
       ],
@@ -95,29 +95,6 @@
       "numero": 897
     },
     "892": {
-      "stato": "RITARDO",
-      "critico": false,
-      "ritardo_attuale": 3,
-      "ritardo_picco": 2,
-      "ritardo_capolinea": 2,
-      "origine": "SARONNO",
-      "destinazione": "MILANO CADORNA",
-      "orario_programmato": "23:53",
-      "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
-      "scansioni": 1,
-      "storico_ritardi": [
-        {
-          "ts": "00:26",
-          "rit": 3
-        }
-      ],
-      "direttrice": "Direttrice 36 (Saronno - Passante - Lodi / Saronno - Bovisa - Cadorna / Melegnano-Passante-Bovisa)",
-      "linea": "S3",
-      "numero": 892
-    },
-    "890": {
       "stato": "REGOLARE",
       "critico": false,
       "ritardo_attuale": 0,
@@ -125,38 +102,38 @@
       "ritardo_capolinea": 0,
       "origine": "SARONNO",
       "destinazione": "MILANO CADORNA",
-      "orario_programmato": "23:23",
+      "orario_programmato": "23:53",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": 0
         }
       ],
       "direttrice": "Direttrice 36 (Saronno - Passante - Lodi / Saronno - Bovisa - Cadorna / Melegnano-Passante-Bovisa)",
       "linea": "S3",
-      "numero": 890
+      "numero": 892
     },
     "2607": {
-      "stato": "RITARDO",
+      "stato": "REGOLARE",
       "critico": false,
-      "ritardo_attuale": 2,
-      "ritardo_picco": 2,
-      "ritardo_capolinea": 2,
+      "ritardo_attuale": -1,
+      "ritardo_picco": -1,
+      "ritardo_capolinea": -1,
       "origine": "MILANO CENTRALE",
       "destinazione": "BRESCIA",
       "orario_programmato": "23:24",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
-          "rit": 2
+          "ts": "06:05",
+          "rit": -1
         }
       ],
       "direttrice": "Direttrice 17 (Verona - Brescia - Milano / Brescia - Treviglio - Milano)",
@@ -173,41 +150,18 @@
       "destinazione": "VERONA PORTA NUOVA",
       "orario_programmato": "22:24",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": -4
         }
       ],
       "direttrice": "Direttrice 17 (Verona - Brescia - Milano / Brescia - Treviglio - Milano)",
       "linea": "RE6",
       "numero": 2645
-    },
-    "24581": {
-      "stato": "RITARDO",
-      "critico": false,
-      "ritardo_attuale": 9,
-      "ritardo_picco": 9,
-      "ritardo_capolinea": 9,
-      "origine": "VARESE",
-      "destinazione": "TREVIGLIO",
-      "orario_programmato": "21:42",
-      "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
-      "scansioni": 1,
-      "storico_ritardi": [
-        {
-          "ts": "00:26",
-          "rit": 9
-        }
-      ],
-      "direttrice": "Direttrice 40 (Varese - Milano Passante - Treviglio)",
-      "linea": "S5",
-      "numero": 24581
     },
     "24583": {
       "stato": "REGOLARE",
@@ -219,12 +173,12 @@
       "destinazione": "TREVIGLIO",
       "orario_programmato": "22:12",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": -4
         }
       ],
@@ -233,22 +187,22 @@
       "numero": 24583
     },
     "24585": {
-      "stato": "RITARDO",
+      "stato": "REGOLARE",
       "critico": false,
-      "ritardo_attuale": 1,
-      "ritardo_picco": 0,
-      "ritardo_capolinea": 0,
+      "ritardo_attuale": -5,
+      "ritardo_picco": -5,
+      "ritardo_capolinea": -5,
       "origine": "VARESE",
       "destinazione": "TREVIGLIO",
       "orario_programmato": "22:42",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
-          "rit": 1
+          "ts": "06:05",
+          "rit": -5
         }
       ],
       "direttrice": "Direttrice 40 (Varese - Milano Passante - Treviglio)",
@@ -265,12 +219,12 @@
       "destinazione": "MILANO CERTOSA",
       "orario_programmato": "23:12",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": -1
         }
       ],
@@ -288,12 +242,12 @@
       "destinazione": "VARESE",
       "orario_programmato": "22:10",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": -2
         }
       ],
@@ -311,12 +265,12 @@
       "destinazione": "GALLARATE",
       "orario_programmato": "22:40",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": 2
         }
       ],
@@ -324,51 +278,51 @@
       "linea": "S5",
       "numero": 24582
     },
-    "24586": {
-      "stato": "REGOLARE",
-      "critico": false,
-      "ritardo_attuale": 0,
-      "ritardo_picco": 1,
-      "ritardo_capolinea": 1,
-      "origine": "TREVIGLIO",
-      "destinazione": "MILANO CERTOSA",
-      "orario_programmato": "23:40",
-      "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
-      "scansioni": 1,
-      "storico_ritardi": [
-        {
-          "ts": "00:26",
-          "rit": 0
-        }
-      ],
-      "direttrice": "Direttrice 40 (Varese - Milano Passante - Treviglio)",
-      "linea": "S5",
-      "numero": 24586
-    },
     "24584": {
       "stato": "RITARDO",
       "critico": false,
       "ritardo_attuale": 1,
-      "ritardo_picco": -1,
-      "ritardo_capolinea": -1,
+      "ritardo_picco": 1,
+      "ritardo_capolinea": 1,
       "origine": "TREVIGLIO",
       "destinazione": "GALLARATE",
       "orario_programmato": "23:10",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": 1
         }
       ],
       "direttrice": "Direttrice 40 (Varese - Milano Passante - Treviglio)",
       "linea": "S5",
       "numero": 24584
+    },
+    "24586": {
+      "stato": "REGOLARE",
+      "critico": false,
+      "ritardo_attuale": -1,
+      "ritardo_picco": -1,
+      "ritardo_capolinea": -1,
+      "origine": "TREVIGLIO",
+      "destinazione": "MILANO CERTOSA",
+      "orario_programmato": "23:40",
+      "note": "",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
+      "scansioni": 1,
+      "storico_ritardi": [
+        {
+          "ts": "06:05",
+          "rit": -1
+        }
+      ],
+      "direttrice": "Direttrice 40 (Varese - Milano Passante - Treviglio)",
+      "linea": "S5",
+      "numero": 24586
     },
     "24685": {
       "stato": "REGOLARE",
@@ -380,41 +334,18 @@
       "destinazione": "MILANO PORTA GARIBALDI",
       "orario_programmato": "23:18",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": -1
         }
       ],
       "direttrice": "Direttrice 1 (Novara - Milano Passante - Treviglio)",
       "linea": "S6",
       "numero": 24685
-    },
-    "2989": {
-      "stato": "RITARDO",
-      "critico": false,
-      "ritardo_attuale": 1,
-      "ritardo_picco": -1,
-      "ritardo_capolinea": -1,
-      "origine": "GALLARATE",
-      "destinazione": "MILANO CENTRALE",
-      "orario_programmato": "23:24",
-      "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
-      "scansioni": 1,
-      "storico_ritardi": [
-        {
-          "ts": "00:26",
-          "rit": 1
-        }
-      ],
-      "direttrice": "Direttrice 35 (Gallarate - Malpensa - Milano Centrale / Malpensa - Milano Cadorna)",
-      "linea": "RE51",
-      "numero": 2989
     },
     "2987": {
       "stato": "REGOLARE",
@@ -426,18 +357,41 @@
       "destinazione": "MILANO CENTRALE",
       "orario_programmato": "22:54",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": -2
         }
       ],
       "direttrice": "Direttrice 35 (Gallarate - Malpensa - Milano Centrale / Malpensa - Milano Cadorna)",
       "linea": "RE51",
       "numero": 2987
+    },
+    "2989": {
+      "stato": "REGOLARE",
+      "critico": false,
+      "ritardo_attuale": -2,
+      "ritardo_picco": -2,
+      "ritardo_capolinea": -2,
+      "origine": "GALLARATE",
+      "destinazione": "MILANO CENTRALE",
+      "orario_programmato": "23:24",
+      "note": "",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
+      "scansioni": 1,
+      "storico_ritardi": [
+        {
+          "ts": "06:05",
+          "rit": -2
+        }
+      ],
+      "direttrice": "Direttrice 35 (Gallarate - Malpensa - Milano Centrale / Malpensa - Milano Cadorna)",
+      "linea": "RE51",
+      "numero": 2989
     },
     "80390": {
       "stato": "REGOLARE",
@@ -449,12 +403,12 @@
       "destinazione": "MILANO CENTRALE",
       "orario_programmato": "22:54",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": -2
         }
       ],
@@ -463,22 +417,22 @@
       "numero": 80390
     },
     "80392": {
-      "stato": "RITARDO",
+      "stato": "REGOLARE",
       "critico": false,
-      "ritardo_attuale": 1,
-      "ritardo_picco": -1,
-      "ritardo_capolinea": -1,
+      "ritardo_attuale": -2,
+      "ritardo_picco": -2,
+      "ritardo_capolinea": -2,
       "origine": "GALLARATE",
       "destinazione": "MILANO CENTRALE",
       "orario_programmato": "23:24",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
-          "rit": 1
+          "ts": "06:05",
+          "rit": -2
         }
       ],
       "direttrice": "Direttrice 35 (Gallarate - Malpensa - Milano Centrale / Malpensa - Milano Cadorna)",
@@ -495,12 +449,12 @@
       "destinazione": "MALPENSA AEROPORTO TERMINAL 2",
       "orario_programmato": "23:26",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": 0
         }
       ],
@@ -518,12 +472,12 @@
       "destinazione": "MILANO CADORNA",
       "orario_programmato": "23:20",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": 0
         }
       ],
@@ -541,12 +495,12 @@
       "destinazione": "MILANO GRECO PIRELLI",
       "orario_programmato": "23:03",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": 1
         }
       ],
@@ -554,46 +508,23 @@
       "linea": "RE13",
       "numero": 2348
     },
-    "24381": {
-      "stato": "RITARDO",
-      "critico": false,
-      "ritardo_attuale": 10,
-      "ritardo_picco": 10,
-      "ritardo_capolinea": 10,
-      "origine": "MILANO BOVISA POLITECNICO",
-      "destinazione": "PAVIA",
-      "orario_programmato": "22:55",
-      "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
-      "scansioni": 1,
-      "storico_ritardi": [
-        {
-          "ts": "00:26",
-          "rit": 10
-        }
-      ],
-      "direttrice": "Direttrice 22 (Alessandria - Pavia - Milano / Pavia - Voghera / Pavia - Passante - Bovisa)",
-      "linea": "S13",
-      "numero": 24381
-    },
     "24383": {
       "stato": "RITARDO",
       "critico": false,
-      "ritardo_attuale": 4,
-      "ritardo_picco": 4,
-      "ritardo_capolinea": 4,
+      "ritardo_attuale": 5,
+      "ritardo_picco": 5,
+      "ritardo_capolinea": 5,
       "origine": "MILANO BOVISA POLITECNICO",
       "destinazione": "PAVIA",
       "orario_programmato": "23:25",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
-          "rit": 4
+          "ts": "06:05",
+          "rit": 5
         }
       ],
       "direttrice": "Direttrice 22 (Alessandria - Pavia - Milano / Pavia - Voghera / Pavia - Passante - Bovisa)",
@@ -610,12 +541,12 @@
       "destinazione": "MILANO BOVISA POLITECNICO",
       "orario_programmato": "23:09",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": 9
         }
       ],
@@ -626,20 +557,20 @@
     "24386": {
       "stato": "RITARDO",
       "critico": false,
-      "ritardo_attuale": 12,
-      "ritardo_picco": 12,
-      "ritardo_capolinea": 12,
+      "ritardo_attuale": 8,
+      "ritardo_picco": 8,
+      "ritardo_capolinea": 8,
       "origine": "PAVIA",
       "destinazione": "MILANO BOVISA POLITECNICO",
       "orario_programmato": "23:39",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
-          "rit": 12
+          "ts": "06:05",
+          "rit": 8
         }
       ],
       "direttrice": "Direttrice 22 (Alessandria - Pavia - Milano / Pavia - Voghera / Pavia - Passante - Bovisa)",
@@ -656,12 +587,12 @@
       "destinazione": "STABIO",
       "orario_programmato": "23:13",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": -1
         }
       ],
@@ -679,12 +610,12 @@
       "destinazione": "PIACENZA",
       "orario_programmato": "23:10",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": -2
         }
       ],
@@ -702,12 +633,12 @@
       "destinazione": "SONDRIO",
       "orario_programmato": "22:19",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": -5
         }
       ],
@@ -725,41 +656,18 @@
       "destinazione": "MILANO PORTA GARIBALDI",
       "orario_programmato": "23:20",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": 1
         }
       ],
       "direttrice": "Direttrice 6 (Milano - Como - Chiasso)",
       "linea": "S11",
       "numero": 25089
-    },
-    "25192": {
-      "stato": "REGOLARE",
-      "critico": false,
-      "ritardo_attuale": -1,
-      "ritardo_picco": -3,
-      "ritardo_capolinea": -3,
-      "origine": "MILANO PORTA GARIBALDI",
-      "destinazione": "CHIASSO",
-      "orario_programmato": "23:09",
-      "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
-      "scansioni": 1,
-      "storico_ritardi": [
-        {
-          "ts": "00:26",
-          "rit": -1
-        }
-      ],
-      "direttrice": "Direttrice 6 (Milano - Como - Chiasso)",
-      "linea": "S11",
-      "numero": 25192
     },
     "25088": {
       "stato": "RITARDO",
@@ -771,18 +679,41 @@
       "destinazione": "SEREGNO",
       "orario_programmato": "23:39",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": 2
         }
       ],
       "direttrice": "Direttrice 6 (Milano - Como - Chiasso)",
       "linea": "S11",
       "numero": 25088
+    },
+    "25192": {
+      "stato": "REGOLARE",
+      "critico": false,
+      "ritardo_attuale": -1,
+      "ritardo_picco": -3,
+      "ritardo_capolinea": -3,
+      "origine": "MILANO PORTA GARIBALDI",
+      "destinazione": "CHIASSO",
+      "orario_programmato": "23:09",
+      "note": "",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
+      "scansioni": 1,
+      "storico_ritardi": [
+        {
+          "ts": "06:05",
+          "rit": -1
+        }
+      ],
+      "direttrice": "Direttrice 6 (Milano - Como - Chiasso)",
+      "linea": "S11",
+      "numero": 25192
     },
     "795": {
       "stato": "REGOLARE",
@@ -794,12 +725,12 @@
       "destinazione": "CAMNAGO-LENTATE",
       "orario_programmato": "23:23",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": 0
         }
       ],
@@ -810,20 +741,20 @@
     "797": {
       "stato": "REGOLARE",
       "critico": false,
-      "ritardo_attuale": -2,
-      "ritardo_picco": -3,
-      "ritardo_capolinea": -3,
+      "ritardo_attuale": 0,
+      "ritardo_picco": 0,
+      "ritardo_capolinea": 0,
       "origine": "MILANO CADORNA",
       "destinazione": "CAMNAGO-LENTATE",
       "orario_programmato": "23:53",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
-          "rit": -2
+          "ts": "06:05",
+          "rit": 0
         }
       ],
       "direttrice": "Direttrice 37 (Mariano/Camnago - Milano)",
@@ -840,12 +771,12 @@
       "destinazione": "MILANO PORTA GARIBALDI",
       "orario_programmato": "23:06",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": -1
         }
       ],
@@ -863,12 +794,12 @@
       "destinazione": "LECCO",
       "orario_programmato": "23:19",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
+          "ts": "06:05",
           "rit": -1
         }
       ],
@@ -879,20 +810,20 @@
     "10087": {
       "stato": "REGOLARE",
       "critico": false,
-      "ritardo_attuale": -1,
+      "ritardo_attuale": -2,
       "ritardo_picco": -2,
       "ritardo_capolinea": -2,
       "origine": "MILANO ROGOREDO",
       "destinazione": "MORTARA",
       "orario_programmato": "23:26",
       "note": "",
-      "prima_rilevazione": "2026-12-21T00:26:17",
-      "ultima_rilevazione": "2026-12-21T00:26:17",
+      "prima_rilevazione": "2026-12-21T06:05:46",
+      "ultima_rilevazione": "2026-12-21T06:05:46",
       "scansioni": 1,
       "storico_ritardi": [
         {
-          "ts": "00:26",
-          "rit": -1
+          "ts": "06:05",
+          "rit": -2
         }
       ],
       "direttrice": "Direttrice 25 (Mortara - Alessandria / Mortara - Milano)",
