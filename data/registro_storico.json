@@ -2062508,9 +2062508,9 @@
         "s": "RITARDO"
       },
       "24183": {
-        "r": 0,
+        "r": -1,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "24014": {
         "r": -1,
@@ -2062600,17 +2062600,17 @@
       "24182": {
         "r": -1,
         "c": false,
-        "s": "RITARDO"
+        "s": "REGOLARE"
       },
       "24184": {
-        "r": 0,
+        "r": -3,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "24186": {
-        "r": 0,
+        "r": -4,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "801": {
         "r": 0,
@@ -2062820,7 +2062820,7 @@
       "897": {
         "r": 0,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "818": {
         "r": 0,
@@ -2062985,12 +2062985,12 @@
       "890": {
         "r": 0,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "892": {
-        "r": 0,
+        "r": -1,
         "c": false,
-        "s": "INATTIVO"
+        "s": "RITARDO"
       },
       "25": {
         "r": 0,
@@ -2063308,9 +2063308,9 @@
         "s": "RITARDO"
       },
       "2607": {
-        "r": 0,
+        "r": -2,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "2619": {
         "r": -3,
@@ -2063373,9 +2063373,9 @@
         "s": "REGOLARE"
       },
       "2645": {
-        "r": -1,
+        "r": -4,
         "c": false,
-        "s": "RITARDO"
+        "s": "REGOLARE"
       },
       "2675": {
         "r": 9,
@@ -2064628,19 +2064628,19 @@
         "s": "RITARDO"
       },
       "24583": {
-        "r": 1,
+        "r": -3,
         "c": false,
-        "s": "RITARDO"
+        "s": "REGOLARE"
       },
       "24585": {
-        "r": -2,
+        "r": -3,
         "c": false,
         "s": "REGOLARE"
       },
       "24587": {
-        "r": 0,
+        "r": 5,
         "c": false,
-        "s": "INATTIVO"
+        "s": "RITARDO"
       },
       "24510": {
         "r": 1,
@@ -2064818,9 +2064818,9 @@
         "s": "RITARDO"
       },
       "24580": {
-        "r": 1,
+        "r": -1,
         "c": false,
-        "s": "RITARDO"
+        "s": "REGOLARE"
       },
       "25301": {
         "r": 2,
@@ -2064833,14 +2064833,14 @@
         "s": "RITARDO"
       },
       "24584": {
-        "r": 0,
+        "r": -1,
         "c": false,
-        "s": "INATTIVO"
+        "s": "RITARDO"
       },
       "24586": {
         "r": 0,
         "c": false,
-        "s": "INATTIVO"
+        "s": "RITARDO"
       },
       "25307": {
         "r": 5,
@@ -2065818,9 +2065818,9 @@
         "s": "RITARDO"
       },
       "24685": {
-        "r": 0,
+        "r": -1,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "24624": {
         "r": -1,
@@ -2066023,14 +2066023,14 @@
         "s": "REGOLARE"
       },
       "2987": {
-        "r": -3,
+        "r": -2,
         "c": false,
-        "s": "RITARDO"
+        "s": "REGOLARE"
       },
       "2989": {
-        "r": 0,
+        "r": -2,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "2916": {
         "r": 2,
@@ -2066213,14 +2066213,14 @@
         "s": "REGOLARE"
       },
       "80390": {
-        "r": -3,
+        "r": -2,
         "c": false,
-        "s": "RITARDO"
+        "s": "REGOLARE"
       },
       "80392": {
-        "r": 0,
+        "r": -2,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "313": {
         "r": 0,
@@ -2066395,7 +2066395,7 @@
       "395": {
         "r": 0,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "310": {
         "r": 0,
@@ -2066590,7 +2066590,7 @@
       "392": {
         "r": 0,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "2303": {
         "r": 12,
@@ -2066698,9 +2066698,9 @@
         "s": "RITARDO"
       },
       "2387": {
-        "r": 0,
+        "r": -3,
         "c": false,
-        "s": "RITARDO"
+        "s": "REGOLARE"
       },
       "2310": {
         "r": 1,
@@ -2066755,7 +2066755,7 @@
       "2348": {
         "r": 0,
         "c": false,
-        "s": "RITARDO"
+        "s": "REGOLARE"
       },
       "24311": {
         "r": 2,
@@ -2066798,9 +2066798,9 @@
         "s": "RITARDO"
       },
       "24381": {
-        "r": 1,
+        "r": 0,
         "c": false,
-        "s": "RITARDO"
+        "s": "REGOLARE"
       },
       "24379": {
         "r": 2,
@@ -2066813,9 +2066813,9 @@
         "s": "REGOLARE"
       },
       "24383": {
-        "r": 0,
+        "r": 4,
         "c": false,
-        "s": "INATTIVO"
+        "s": "RITARDO"
       },
       "24314": {
         "r": -4,
@@ -2066948,12 +2066948,12 @@
         "s": "RITARDO"
       },
       "24386": {
-        "r": 0,
+        "r": 2,
         "c": false,
-        "s": "INATTIVO"
+        "s": "RITARDO"
       },
       "24384": {
-        "r": 0,
+        "r": -3,
         "c": false,
         "s": "REGOLARE"
       },
@@ -2067118,9 +2067118,9 @@
         "s": "REGOLARE"
       },
       "25592": {
-        "r": 0,
+        "r": -1,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "25408": {
         "r": 0,
@@ -2067648,9 +2067648,9 @@
         "s": "REGOLARE"
       },
       "10889": {
-        "r": 0,
+        "r": -2,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "10854": {
         "r": -1,
@@ -2068128,9 +2068128,9 @@
         "s": "RITARDO"
       },
       "2844": {
-        "r": -1,
+        "r": -5,
         "c": false,
-        "s": "RITARDO"
+        "s": "REGOLARE"
       },
       "2876": {
         "r": -2,
@@ -2068453,9 +2068453,9 @@
         "s": "REGOLARE"
       },
       "25089": {
-        "r": 0,
+        "r": -3,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "25016": {
         "r": 1,
@@ -2068628,14 +2068628,14 @@
         "s": "RITARDO"
       },
       "25088": {
-        "r": 0,
+        "r": -1,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "25192": {
-        "r": 0,
+        "r": -3,
         "c": false,
-        "s": "RITARDO"
+        "s": "REGOLARE"
       },
       "25503": {
         "r": 1,
@@ -2069575,12 +2069575,12 @@
       "795": {
         "r": 0,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "797": {
         "r": 0,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "712": {
         "r": 0,
@@ -2069943,7 +2069943,7 @@
         "s": "REGOLARE"
       },
       "24889": {
-        "r": 0,
+        "r": -2,
         "c": false,
         "s": "REGOLARE"
       },
@@ -2070113,9 +2070113,9 @@
         "s": "REGOLARE"
       },
       "24886": {
-        "r": 0,
+        "r": -2,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "10498": {
         "r": -1,
@@ -2070193,9 +2070193,9 @@
         "s": "RITARDO"
       },
       "10087": {
-        "r": 0,
+        "r": -1,
         "c": false,
-        "s": "INATTIVO"
+        "s": "RITARDO"
       },
       "10018": {
         "r": -3,
