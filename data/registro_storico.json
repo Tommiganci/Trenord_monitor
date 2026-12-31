@@ -2079737,9 +2079737,9 @@
         "s": "REGOLARE"
       },
       "24183": {
-        "r": 0,
+        "r": 1,
         "c": false,
-        "s": "INATTIVO"
+        "s": "RITARDO"
       },
       "24014": {
         "r": -1,
@@ -2079832,14 +2079832,14 @@
         "s": "RITARDO"
       },
       "24184": {
-        "r": 0,
+        "r": -3,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "24186": {
-        "r": 0,
+        "r": -4,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "801": {
         "r": 0,
@@ -2080049,7 +2080049,7 @@
       "897": {
         "r": 0,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "818": {
         "r": 0,
@@ -2080218,8 +2080218,8 @@
       },
       "892": {
         "r": 0,
-        "c": false,
-        "s": "INATTIVO"
+        "c": true,
+        "s": "SOPPRESSO"
       },
       "25": {
         "r": 0,
@@ -2080537,9 +2080537,9 @@
         "s": "RITARDO"
       },
       "2607": {
-        "r": 0,
+        "r": 4,
         "c": false,
-        "s": "INATTIVO"
+        "s": "RITARDO"
       },
       "2619": {
         "r": 2,
@@ -2080602,9 +2080602,9 @@
         "s": "REGOLARE"
       },
       "2645": {
-        "r": 6,
+        "r": -4,
         "c": false,
-        "s": "RITARDO"
+        "s": "REGOLARE"
       },
       "2675": {
         "r": 20,
@@ -2081857,19 +2081857,19 @@
         "s": "RITARDO"
       },
       "24585": {
-        "r": -2,
+        "r": -4,
         "c": false,
         "s": "REGOLARE"
       },
       "24583": {
-        "r": 5,
+        "r": 2,
         "c": false,
         "s": "RITARDO"
       },
       "24587": {
-        "r": 0,
+        "r": -1,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "24508": {
         "r": 3,
@@ -2082057,19 +2082057,19 @@
         "s": "RITARDO"
       },
       "24582": {
-        "r": 0,
+        "r": 4,
+        "c": false,
+        "s": "RITARDO"
+      },
+      "24584": {
+        "r": -2,
         "c": false,
         "s": "REGOLARE"
       },
-      "24584": {
-        "r": 0,
-        "c": false,
-        "s": "INATTIVO"
-      },
       "24586": {
-        "r": 0,
+        "r": -1,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "25307": {
         "r": 5,
@@ -2083047,9 +2083047,9 @@
         "s": "RITARDO"
       },
       "24685": {
-        "r": 0,
+        "r": 3,
         "c": false,
-        "s": "INATTIVO"
+        "s": "RITARDO"
       },
       "24624": {
         "r": 5,
@@ -2083252,14 +2083252,14 @@
         "s": "RITARDO"
       },
       "2987": {
-        "r": -4,
+        "r": 0,
         "c": false,
         "s": "REGOLARE"
       },
       "2989": {
-        "r": 0,
+        "r": 2,
         "c": false,
-        "s": "INATTIVO"
+        "s": "RITARDO"
       },
       "2916": {
         "r": -1,
@@ -2083442,12 +2083442,12 @@
         "s": "REGOLARE"
       },
       "80392": {
-        "r": 0,
+        "r": 2,
         "c": false,
-        "s": "INATTIVO"
+        "s": "RITARDO"
       },
       "80390": {
-        "r": -4,
+        "r": 0,
         "c": false,
         "s": "REGOLARE"
       },
@@ -2083624,7 +2083624,7 @@
       "395": {
         "r": 0,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "310": {
         "r": 0,
@@ -2083819,7 +2083819,7 @@
       "392": {
         "r": 0,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "2303": {
         "r": -1,
@@ -2083982,7 +2083982,7 @@
         "s": "REGOLARE"
       },
       "2348": {
-        "r": 0,
+        "r": 2,
         "c": false,
         "s": "RITARDO"
       },
@@ -2084042,9 +2084042,9 @@
         "s": "REGOLARE"
       },
       "24383": {
-        "r": 0,
+        "r": -1,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "24314": {
         "r": -2,
@@ -2084177,14 +2084177,14 @@
         "s": "RITARDO"
       },
       "24384": {
-        "r": 0,
+        "r": -1,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "24386": {
-        "r": 0,
+        "r": -3,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "25160": {
         "r": -2,
@@ -2084364,7 +2084364,7 @@
       "25592": {
         "r": 0,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "25414": {
         "r": 2,
@@ -2084872,9 +2084872,9 @@
         "s": "RITARDO"
       },
       "10889": {
-        "r": 0,
+        "r": -2,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "10852": {
         "r": 3,
@@ -2085352,9 +2085352,9 @@
         "s": "RITARDO"
       },
       "2844": {
-        "r": 5,
+        "r": -2,
         "c": false,
-        "s": "RITARDO"
+        "s": "REGOLARE"
       },
       "2874": {
         "r": 33,
@@ -2085682,9 +2085682,9 @@
         "s": "REGOLARE"
       },
       "25089": {
-        "r": 0,
+        "r": -3,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "25018": {
         "r": 1,
@@ -2085857,14 +2085857,14 @@
         "s": "RITARDO"
       },
       "25088": {
-        "r": 0,
+        "r": 1,
         "c": false,
-        "s": "INATTIVO"
+        "s": "RITARDO"
       },
       "25192": {
-        "r": 0,
+        "r": -4,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "25503": {
         "r": 2,
@@ -2086804,12 +2086804,12 @@
       "795": {
         "r": 0,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "797": {
         "r": 0,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "712": {
         "r": 0,
@@ -2087172,7 +2087172,7 @@
         "s": "REGOLARE"
       },
       "24889": {
-        "r": 0,
+        "r": 2,
         "c": false,
         "s": "RITARDO"
       },
@@ -2087342,9 +2087342,9 @@
         "s": "RITARDO"
       },
       "24886": {
-        "r": 0,
+        "r": 4,
         "c": false,
-        "s": "INATTIVO"
+        "s": "RITARDO"
       },
       "10498": {
         "r": 2,
@@ -2087427,9 +2087427,9 @@
         "s": "REGOLARE"
       },
       "10087": {
-        "r": 0,
+        "r": -1,
         "c": false,
-        "s": "INATTIVO"
+        "s": "REGOLARE"
       },
       "10024": {
         "r": -1,
