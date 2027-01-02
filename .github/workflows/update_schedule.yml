@@ -1,0 +1,77 @@
+name: Update Schedule (GTFS)
+
+on:
+  schedule:
+    # 1 e 15 di ogni mese alle 03:30 UTC (04:30/05:30 ora italiana)
+    # Cosi intercetta subito anche i cambi orario di giugno e dicembre
+    - cron: '30 3 1,15 * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Forza aggiornamento anche se i metadati GTFS non sono cambiati'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+
+concurrency:
+  group: trenord-monitor
+  cancel-in-progress: false
+
+jobs:
+  update-schedule:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Europe/Rome
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Check and Update GTFS Schedule
+        run: |
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then
+            python auto_update_schedule.py --force
+          else
+            python auto_update_schedule.py
+          fi
+
+      - name: Export updated dashboard assets
+        run: |
+          if ls data/database_totale_*.json 1> /dev/null 2>&1; then
+            python bollettino.py --export-html
+          else
+            mkdir -p docs/data
+            cp data/stazioni.json docs/data/stazioni.json
+            cp data/orari_tratte_compresso.json docs/data/orari_tratte_compresso.json
+          fi
+
+      - name: Commit and Push Schedule Updates
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add trenord_gtfs.zip direttrici/ data/ docs/
+          if ! git diff --staged --quiet; then
+            git commit -m "Auto-update timetable and direttrici [$(date '+%Y-%m-%d %H:%M')]"
+            git pull --rebase -X theirs origin main
+            git push origin main
+          else
+            echo "Nessun aggiornamento orario da salvare"
+          fi
